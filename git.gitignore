@@ -14,21 +14,24 @@ web-build/
 .DS_Store
 Thumbs.db
 
-# JavaScript
-*.jsbundle
-*.map
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
 
 # Environment variables
 .env
 .env.local
-.env.production
+.env.development.local
+.env.test.local
+.env.production.local
 
-# Logs
-logs
-*.log
-yarn-debug.log*
-yarn-error.log*
-lerna-debug.log*
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Runtime data
 pids
@@ -38,10 +41,8 @@ pids
 
 # Coverage directory used by tools like istanbul
 coverage/
-.nyc_output
 
 # Dependency directories
-node_modules/
 jspm_packages/
 
 # Optional npm cache directory
@@ -55,6 +56,3 @@ jspm_packages/
 
 # Yarn Integrity file
 .yarn-integrity
-
-# dotenv environment variables file
-.env
